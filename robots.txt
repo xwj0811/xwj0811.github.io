@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /routine/
+Sitemap: https://xiangweijing.top/sitemap.xml

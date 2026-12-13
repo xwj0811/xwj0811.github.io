@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="routine · 收入、任务与训练记录">
+<title>routine · 向伟静</title><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+:root{--fs-title:22px;--fs-sub:16px;--fs-text:14px;--fs-meta:12px;--ink:#1b3a54;--text:#2c3b49;--muted:#5e6b77;--brand:#1f6f9c;--line:#d8e3ea;--panel-bg:linear-gradient(165deg,#fff,#fafbfc);--panel-line:#e2e8ed;--panel-edge:#d5dfe6;--panel-shadow:0 1px 2px #1f507808,0 5px 18px #1f507808,0 14px 30px #1f507805}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--text);font:var(--fs-text)/1.8 "Segoe UI","Microsoft YaHei",sans-serif}h1,h2,h3,p{margin:0}h1,h2{font-size:var(--fs-title);color:var(--ink);font-weight:600}h3{font-size:var(--fs-sub);font-weight:500}a{color:var(--brand);text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button,a,summary{touch-action:manipulation}button{cursor:pointer;border:1px solid var(--line);border-radius:7px;padding:8px 15px;background:#fff}button:hover{border-color:var(--brand)}button:disabled{cursor:default;opacity:.5}button.primary{background:var(--brand);color:#fff;border-color:var(--brand)}:focus-visible{outline:3px solid var(--brand);outline-offset:3px}input,textarea,select{border:1px solid var(--line);border-radius:6px;padding:9px;background:#fff;max-width:100%}textarea{resize:vertical;min-height:74px}input[type=checkbox]{accent-color:var(--brand);width:18px;height:18px;flex-shrink:0}input[type=date]{min-width:0}main,header{max-width:1000px;margin:auto;padding:0 40px}header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:28px;padding-bottom:23px;border-bottom:1px solid var(--line)}header nav{display:flex;align-items:center;gap:20px}.brand{font-size:var(--fs-title);color:var(--ink)}.muted,small{color:var(--muted);font-size:var(--fs-text)}.intro{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:33px 0 24px}.intro label{display:flex;gap:10px;align-items:center}section{margin:0 0 24px;padding:26px 28px;border:1px solid var(--panel-line);border-bottom-color:var(--panel-edge);border-radius:12px;background:var(--panel-bg);box-shadow:var(--panel-shadow)}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:23px}.actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.metrics{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin:22px 0}.metric{border-left:2px solid var(--line);padding-left:17px}.amount{font-size:var(--fs-title);font-variant-numeric:tabular-nums;color:var(--brand);letter-spacing:.04em;margin:5px 0}.metric label{color:var(--muted)}.track{height:3px;background:#e6eef3;border-radius:4px;margin:22px 0 9px;overflow:hidden}.track i{display:block;height:100%;background:var(--brand);width:0}.split{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}details{margin-top:22px;border-top:1px solid var(--line);padding-top:14px}summary{cursor:pointer;color:var(--muted)}.settings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0}.settings label{display:grid;gap:6px}.taskgroups{display:grid;grid-template-columns:1fr 1fr;gap:30px}.grouphead{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:1px solid var(--line)}.tasks{list-style:none;margin:0;padding:0}.task{display:flex;align-items:flex-start;gap:10px;padding:13px 0;border-bottom:1px solid #e8edf1}.task label{flex:1;min-width:0;display:flex;align-items:flex-start;gap:10px;cursor:pointer}.task input{margin-top:4px}.task span{overflow-wrap:anywhere;white-space:pre-wrap}.task.done span{text-decoration:line-through;color:var(--muted)}.task .edit{border:0;padding:0 4px;background:transparent;color:var(--muted);flex-shrink:0}.empty{padding:22px 0;color:var(--muted)}.add{display:grid;gap:9px;margin-top:16px}.add textarea{width:100%}.add button{justify-self:start}.sync{margin-top:22px;padding-top:17px;border-top:1px solid var(--line);display:grid;gap:8px}.training{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.training button{padding:18px 10px;text-align:left;color:var(--muted)}.training button[aria-pressed=true]{background:#f3f8fb;border-color:var(--brand);color:var(--ink)}.training strong{display:block;font-size:var(--fs-sub);font-weight:500}.trainfoot{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.history{list-style:none;margin:10px 0 0;padding:0}.history li{padding:7px 0;border-bottom:1px solid var(--line)}footer{padding:3px 0 34px;color:var(--muted)}#notice{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:12px 20px;border-radius:8px;max-width:90%;z-index:10}dialog{width:min(510px,92vw);border:1px solid var(--line);border-radius:12px;padding:25px;color:var(--text)}dialog::backdrop{background:#1b3a5444}dialog textarea{width:100%;margin:18px 0}dialog .actions{justify-content:flex-end}.danger{color:#944329}.backup{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}.textbutton{border:0;padding:0;background:none;color:var(--brand)}[hidden]{display:none!important}
+@media(max-width:760px){:root{--fs-title:22px;--fs-sub:16px;--fs-text:14px;--fs-meta:12px}header,main{padding-left:20px;padding-right:20px}header nav{gap:14px}.intro{align-items:flex-start;flex-direction:column}section{padding:21px 18px}.taskgroups{grid-template-columns:1fr;gap:28px}.settings{grid-template-columns:1fr}.training{gap:7px}.training button{padding:14px 9px}.sectionhead{align-items:flex-start}.metrics{gap:10px}.metric{padding-left:11px}}
+.accountbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}.accountbar>div:first-child{display:grid;gap:3px}.accountbar strong{font-size:var(--fs-sub);font-weight:500}.accountbar #cloud-status{color:var(--muted)}.authfields{display:grid;gap:14px;margin:18px 0}.authfields label{display:grid;gap:5px}.authfields input{width:100%;min-width:0}.authmodes{display:flex;gap:16px;margin-top:18px;flex-wrap:wrap}.autherror{color:#944329;min-height:1.8em}.recoverycode{width:100%;font-family:monospace;word-break:break-all;margin:18px 0}dialog p{margin:12px 0}.ack{display:flex;align-items:center;gap:9px;margin:15px 0}.ack input{margin:0}.accountbar .actions button{white-space:nowrap}@media(max-width:760px){.accountbar{align-items:flex-start;flex-direction:column}.accountbar .actions{width:100%}.accountbar .actions button{flex:1;padding:8px 10px}}
+.lunch-settings{grid-template-columns:repeat(2,minmax(0,1fr))}.lunch-settings input{width:100%;min-width:0}
+.savings-overview{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;margin-bottom:30px}.savings-amount{margin:7px 0;font-weight:600}.savings-goal{padding:18px;border:1px solid var(--line);border-radius:9px;background:#f6fafc}.savings-goal p{margin-top:10px}.savings-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:25px 0 8px}.savings-heading label{display:flex;align-items:center;gap:8px}.savings-account{margin-top:0;padding:0;border-top:0;border-bottom:1px solid var(--line)}.savings-account summary{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(115px,auto) 40px 35px;align-items:center;gap:12px;padding:15px 0;list-style:none;color:var(--text)}.savings-account summary::-webkit-details-marker{display:none}.savings-account summary:after{content:'展开';font-size:var(--fs-meta);grid-column:5;text-align:right;color:var(--brand)}.savings-account[open] summary:after{content:'收起'}.savings-account summary>.muted{text-align:right}.savings-account-name{overflow-wrap:anywhere;color:var(--ink)}.savings-account strong{text-align:right;font-variant-numeric:tabular-nums}.savings-account .split{padding:5px 0 10px}.savings-account ul{margin-bottom:15px}.savings-type{padding:1px 7px;border-radius:5px;background:#edf3f7;color:var(--muted)}.savings-disclaimer{margin-top:22px}.savings-bars{display:flex;align-items:flex-end;gap:12px;overflow-x:auto;padding:18px 0 8px}.savings-bar{flex:1;min-width:92px;display:flex;flex-direction:column;align-items:center;gap:8px;font-variant-numeric:tabular-nums}.savings-bar i{width:24px;background:linear-gradient(#4a91b8,#1f6f9c);border-radius:4px 4px 0 0}.savings-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}.savings-table th,.savings-table td{text-align:right;padding:8px 4px;border-bottom:1px solid var(--line)}.savings-table th:first-child,.savings-table td:first-child{text-align:left}@media(max-width:760px){.savings-overview{grid-template-columns:1fr;gap:18px}.savings-heading{align-items:flex-start;flex-direction:column}.savings-account summary{grid-template-columns:minmax(0,1fr) auto;gap:6px}.savings-type{justify-self:end}.savings-account strong{text-align:left}.savings-account summary:after{grid-column:2}.savings-account summary>.muted{display:none}.savings-bars{gap:8px}}
+
+/* routine dashboard: shared layout and surface rhythm */
+:root{--panel-shadow:0 1px 3px #1b3a5408,0 8px 28px #1b3a5406;--line:#e2e9ee}
+body{background:#fff}header,main{max-width:1200px}header{padding-top:25px;padding-bottom:20px}.brand{font-weight:600;letter-spacing:.02em}header nav{color:var(--muted)}.accountbar{padding:18px 0;border-bottom:0}.accountbar #cloud-status{font-size:var(--fs-meta)}.intro{padding:27px 0 30px;border-top:1px solid var(--line)}.intro h1{letter-spacing:.04em}.intro p{margin-top:5px}.intro label{color:var(--muted)}
+section{border-radius:16px;padding:26px;background:var(--panel-bg);margin-bottom:24px}.sectionhead{margin-bottom:20px}.sectionhead h2{font-size:var(--fs-sub);font-weight:600;letter-spacing:.03em}.sectionhead>.muted{font-size:var(--fs-meta)}button{border-radius:8px;padding:8px 13px;transition:background .15s,border-color .15s}button:hover:not(:disabled){background:#f3f8fb}button.primary:hover:not(:disabled){background:#195b81}.textbutton:hover:not(:disabled){background:transparent;text-decoration:underline}input,select,textarea{border-color:var(--line);border-radius:8px}input:focus,select:focus,textarea:focus{border-color:var(--brand)}
+.finance-grid,.task-columns,.fitness-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}.finance-grid{margin-bottom:24px;align-items:stretch}.finance-grid>section{margin:0;min-width:0}.finance-grid .metrics{margin:24px 0}.metric{border:0;padding:0}.amount{font-weight:600;font-size:var(--fs-title);letter-spacing:.01em;margin:10px 0;font-variant-numeric:tabular-nums}.track{height:4px;margin-top:20px}.finance-grid .settings{grid-template-columns:repeat(2,minmax(0,1fr))}.finance-grid .savings-overview{grid-template-columns:1fr;gap:17px;margin-bottom:0}.savings-goal{padding:14px 16px;background:#f7fafc}.savings-goal strong{font-weight:500}.savings-goal .track{margin:12px 0 0}.savings-disclaimer{font-size:var(--fs-meta)}.finance-grid .savings-account summary{grid-template-columns:minmax(0,1fr) auto}.finance-grid .savings-account summary>.muted{display:none}.finance-grid .savings-account summary:after{grid-column:2}.finance-grid .savings-account strong{text-align:left}.savings-bars{gap:8px}.savings-bar{min-width:85px;font-size:var(--fs-meta)}
+details{margin-top:20px;padding-top:14px}details>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;font-size:var(--fs-text)}details>summary::-webkit-details-marker{display:none}details>summary:after{content:'展开';font-size:var(--fs-meta);color:var(--brand);white-space:nowrap}details[open]>summary:after{content:'收起'}details[open]>summary{margin-bottom:15px}.savings-account>summary{display:grid}.savings-account[open]>summary{margin-bottom:0}.savings-table{font-size:var(--fs-meta)}
+.task-columns{gap:0}.task-column{min-width:0;padding-right:26px}.week-column{border-left:1px solid var(--line);padding:0 0 0 26px}.column-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:16px}.column-title>h3{font-size:var(--fs-sub);font-weight:600}.column-title>.muted{font-size:var(--fs-meta)}.taskgroups{grid-template-columns:minmax(0,1fr);gap:25px}.grouphead{padding-bottom:8px}.grouphead h3{font-size:var(--fs-meta);font-weight:600;letter-spacing:.12em}.grouphead>.muted{font-size:var(--fs-meta)}.task{padding:12px 0}.task .edit{font-size:var(--fs-meta)}.task label{min-width:0}.task .task-copy{display:block;white-space:normal}.task .task-text{display:block;white-space:pre-wrap}.task time{display:block;font-size:var(--fs-meta);color:var(--muted);margin-bottom:2px}.task.done .task-copy{text-decoration:none}.task.done time{text-decoration:none}.empty{padding:17px 0;font-size:var(--fs-text)}.add{grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:10px}.add textarea{min-height:55px;height:55px}.add button{white-space:nowrap}.sync{margin-top:25px;font-size:var(--fs-meta)}.sync .muted{font-size:var(--fs-meta)}.sync details{margin-top:0}.week-range{font-size:var(--fs-meta);margin:-8px 0 18px}.fitness-columns{gap:0}.fitness-today{padding-right:26px;min-width:0}.fitness-month{padding-left:26px;border-left:1px solid var(--line);min-width:0}.training{gap:8px}.training button{border-radius:10px;text-align:center;padding:16px 6px;font-size:var(--fs-meta)}.training strong{font-size:var(--fs-text);margin-bottom:3px}.trainfoot{margin-top:18px;align-items:flex-start}.trainfoot p{font-size:var(--fs-meta)}.training-month-counts{display:grid;gap:17px;margin-top:21px}.training-stat-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.training-stat-head strong{font-size:var(--fs-sub);font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}.training-stat-head small{font-size:var(--fs-meta);font-weight:400}.training-stat-track{height:5px;background:#edf3f7;border-radius:4px;margin-top:8px;overflow:hidden}.training-stat-track i{display:block;height:100%;background:var(--brand);border-radius:4px}.month-note{font-size:var(--fs-meta);margin-top:20px}footer{padding-top:3px;font-size:var(--fs-meta)}footer .backup{margin-top:7px;gap:18px}
+@media(max-width:760px){header,main{padding-left:18px;padding-right:18px}header{padding-top:20px;padding-bottom:16px}.intro{padding:22px 0}.accountbar{padding:16px 0}.finance-grid,.task-columns,.fitness-columns{grid-template-columns:minmax(0,1fr);gap:18px}.finance-grid{margin-bottom:18px}section{padding:21px 18px;margin-bottom:18px;border-radius:13px}.finance-grid .settings{grid-template-columns:minmax(0,1fr)}.task-column,.fitness-today{padding:0}.week-column,.fitness-month{padding:22px 0 0;border-left:0;border-top:1px solid var(--line)}.task-columns,.fitness-columns{gap:24px}.sectionhead{align-items:center;gap:10px}.sectionhead button{padding:7px 10px}.add{grid-template-columns:minmax(0,1fr)}.add button{justify-self:end}.column-title{margin-bottom:14px}.savings-goal .split{gap:8px}.trainfoot{gap:12px}.trainfoot button{width:100%}.training button{padding:16px 6px}.savings-table{font-size:var(--fs-meta)}.savings-table th,.savings-table td{padding:8px 2px}.finance-grid .savings-heading{gap:9px}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+
+/* Consistent roles: page title, section title, body/control, secondary note. */
+h1,.brand,.amount{font-size:var(--fs-title)}
+h2,h3,.sectionhead h2,.column-title>h3,.grouphead h3,.training strong,.accountbar strong,.savings-heading strong{font-size:var(--fs-sub);font-weight:600;color:var(--ink)}
+.grouphead h3{letter-spacing:.06em}
+button,input,select,textarea,.task .edit,.savings-table,.history,.savings-account-name,.savings-account strong,.training-stat-head>span{font-size:var(--fs-text)}
+.muted,small,.metric label,.accountbar #cloud-status,.sectionhead>.muted,.column-title>.muted,.grouphead>.muted,.empty,.task time,.week-range,.trainfoot p,.month-note,.savings-disclaimer,.savings-bar,.savings-type,.training button,.training-stat-head small,footer,summary:after{font-size:var(--fs-meta);line-height:1.8}
+.sync{font-size:var(--fs-text)}.sync .muted{font-size:var(--fs-meta)}
+.savings-goal strong,.training-stat-head strong{font-size:var(--fs-sub)}
+.savings-goal .split{align-items:baseline}.settings input[readonly]{background:#f5f8fa;color:var(--muted)}
+
+/* Quiet surfaces and a consistent type scale across both layouts. */
+:root{
+  --ink:#172b3a;--text:#304351;--muted:#526574;--brand:#194d65;
+  --line:#dfe7eb;--panel-line:#e1e8ed;--panel-edge:#d9e3e9;
+  --panel-bg:#fff;--panel-shadow:0 2px 3px #172b3a05,0 12px 30px #172b3a07;
+}
+body{background:#f4f7f9;line-height:1.55}
+header{border-color:var(--line)}
+.accountbar{padding-block:16px}
+.intro{padding-block:18px 22px}
+section{border-radius:18px}
+.sectionhead{min-height:36px;margin-bottom:14px}
+.finance-grid .metrics{margin:14px 0 10px}
+.finance-grid .amount{
+  font-size:var(--fs-title);letter-spacing:-.025em;margin:2px 0 5px;
+  font-weight:650;color:var(--ink)
+}
+.finance-grid>section{display:flex;flex-direction:column;gap:3px}
+.finance-grid>section>details{margin-top:auto}
+.finance-grid .track{margin-top:8px}
+.finance-grid .split.muted{margin-bottom:14px}
+.finance-grid .savings-overview{gap:12px;margin-bottom:14px}
+.savings-goal{padding:10px 12px;background:#f3f7f9;border-color:transparent}
+.savings-goal strong{font-size:var(--fs-text)}
+.savings-goal:has(#savings-goal-note:empty)>.track{display:none}
+.grouphead{border-color:var(--line)}
+.grouphead h3{font-size:var(--fs-text);letter-spacing:.08em}
+.taskgroups{gap:19px}
+.empty{padding:10px 0}
+.add{margin-top:8px}
+.add textarea{min-height:45px;height:45px}
+.training button{
+  display:grid;align-content:center;justify-items:center;gap:3px;min-height:66px;
+  font-size:var(--fs-text)
+}
+.training strong{margin:0}
+.training button[aria-pressed=true]{background:#eaf2f6}
+.trainfoot{justify-content:flex-end}
+.sync{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sync button,summary{min-height:36px}
+#private-gate h1{margin-bottom:6px}
+#private-gate section>.primary{margin-top:15px}
+#private-status:not(:empty){margin-top:12px}
+.muted:empty,#private-status:empty,#storage-status:empty{display:none}
+@media(max-width:760px){
+  .intro{flex-direction:row;align-items:center}
+  .intro label{gap:6px}
+  section{border-radius:14px}
+}
+
+.savings-mask{
+  display:flex;align-items:center;min-height:80px;color:var(--muted);
+  font-size:var(--fs-title);letter-spacing:.12em
+}
+.savings-actions{margin-bottom:10px}
+.daily-progress{
+  display:block;width:100%;height:6px;appearance:none;border:0;border-radius:8px;
+  background:#e6eef3;overflow:hidden;margin:0 0 18px
+}
+.daily-progress::-webkit-progress-bar{background:#e6eef3}
+.daily-progress::-webkit-progress-value{background:var(--brand)}
+.daily-progress::-moz-progress-bar{background:var(--brand)}
+.week-chart{padding:10px 14px;background:#f4f8fa;border:1px solid var(--line);border-radius:10px;margin-bottom:18px}
+.chart-legend{display:flex;justify-content:flex-end;gap:14px}
+.chart-legend span::before{content:'';display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px}
+.chart-legend .chart-done::before,.week-chart-meter .chart-done{background:var(--brand)}
+.chart-legend .chart-todo::before,.week-chart-meter .chart-todo{background:#adc4d1}
+#week-chart-bars{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin:6px 0 0;padding:0;list-style:none}
+.week-chart-column{display:grid;justify-items:center;gap:4px;font-size:var(--fs-meta);color:var(--muted)}
+.week-chart-meter{
+  display:flex;flex-direction:column-reverse;width:min(18px,75%);height:42px;
+  border-bottom:2px solid #d7e3ea;overflow:hidden;border-radius:3px 3px 0 0
+}
+.task-list-label{list-style:none;color:var(--muted);font-size:var(--fs-meta);padding:9px 0 3px}
+.task{border:1px solid var(--line);border-radius:9px;margin:4px 0;padding:8px 10px}
+.task.done{background:#f4f8fa}
+.task .edit{color:var(--brand)}
+.task input{margin-top:2px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="https://xiangweijing.top/">向伟静</a><nav aria-label="导航"><a href="https://xiangweijing.top/">主页</a><span aria-current="page">routine</span></nav></header>
+<main id="private-gate" style="max-width:540px;padding-top:64px"><section><h1>routine</h1><p class="muted">私人记录</p><p id="private-status" role="status"></p><button id="private-login" class="primary">登录</button></section></main>
+<main id="routine-app" hidden>
+<div class="accountbar"><div><strong id="account-name">尚未登录</strong><span id="cloud-status" role="status" aria-live="polite">登录后开启手机与电脑同步</span></div><div class="actions"><button id="sync-now" disabled>立即同步</button><button id="open-auth">登录</button><button id="cloud-logout" hidden>退出</button></div></div>
+<div class="intro"><div><h1>routine</h1></div><label>日期 <input id="date" type="date" required aria-label="记录日期"></label></div>
+<div class="finance-grid"><section aria-labelledby="work-title">
+<div class="sectionhead"><h2 id="work-title">收入</h2><span id="work-status" class="muted"></span></div>
+<p id="work-window" class="muted"></p>
+<div class="metrics"><div class="metric"><p id="earned" class="amount">¥ —</p><p id="paid-time" class="muted"></p></div></div>
+<div class="track" aria-hidden="true"><i id="work-progress"></i></div><div class="split muted"><span id="duration"></span><span id="rate"></span></div>
+<details id="salary-settings"><summary>工资与上下班时间</summary><form id="settings"><div class="settings"><label>月薪（元）<input id="salary" type="number" min="0.01" max="100000000" step="0.01" required placeholder="填写你的月薪"></label><label>每月计薪天数<input id="days" type="number" value="21.75" readonly aria-describedby="statutory-note"></label><label>上班时间<input id="startTime" type="time" value="09:00" required></label><label>下班时间<input id="endTime" type="time" value="18:00" required></label></div><label class="ack"><input id="lunch-enabled" type="checkbox">设置午休</label><div class="settings lunch-settings"><label>午休开始<input id="lunchStart" type="time" value="12:00" required disabled></label><label>午休结束<input id="lunchEnd" type="time" value="13:00" required disabled></label></div><button type="submit">保存设置</button></form><p class="muted" id="statutory-note">折算时薪 = 月薪 ÷ 21.75 ÷ 8。每日最多累计 8 小时，扣除午休。</p></details>
+</section><section id="savings-section" aria-labelledby="savings-title">
+<div class="sectionhead"><h2 id="savings-title">存款余额</h2><button id="savings-visibility" type="button" aria-expanded="false" aria-controls="savings-content">显示余额</button></div>
+<div id="savings-mask" class="savings-mask" aria-hidden="true">¥ ••••••</div>
+<div id="savings-content" hidden>
+<div class="savings-overview"><div><p class="amount savings-amount" id="savings-total"></p><p id="savings-change" class="muted"></p><p id="savings-note" class="muted"></p></div><div class="savings-actions"><button id="savings-update" type="button">更新余额</button></div><div class="savings-goal"><div class="split"><strong id="savings-goal-text">还没设目标</strong><button id="savings-goal-open" class="textbutton">设置目标</button></div><p id="savings-goal-note" class="muted"></p><div class="track" aria-hidden="true"><i id="savings-goal-progress"></i></div></div></div>
+<details id="savings-details"><summary>账户与余额走势</summary><div class="savings-heading"><h3>走势</h3><label>查看月份 <input id="savings-month" type="month" min="2000-01" aria-label="查看存款月份"></label></div><div id="savings-trend"></div>
+<div class="savings-heading"><h3>账户</h3></div><div id="savings-accounts"></div>
+
+</details></div></section></div>
+<section aria-labelledby="tasks-title"><div class="sectionhead"><h2 id="tasks-title">任务清单</h2></div>
+<div class="task-columns"><div class="task-column"><div class="column-title"><h3>当日</h3><span id="daily-task-count" class="muted"></span></div><progress id="daily-task-progress" class="daily-progress" value="0" max="1" aria-label="当日任务完成进度"></progress><div class="taskgroups">
+<div><div class="grouphead"><h3>WORK</h3><span class="muted" id="work-count"></span></div><ul class="tasks" id="work-tasks"></ul><form class="add" data-category="WORK"><textarea aria-label="新增 WORK 任务" maxlength="4000" placeholder="新增工作任务" required></textarea><button type="submit">添加</button></form></div>
+<div><div class="grouphead"><h3>STUDY</h3><span class="muted" id="study-count"></span></div><ul class="tasks" id="study-tasks"></ul><form class="add" data-category="STUDY"><textarea aria-label="新增 STUDY 任务" maxlength="4000" placeholder="新增学习任务" required></textarea><button type="submit">添加</button></form></div>
+</div>
+</div><div class="task-column week-column"><div class="column-title"><h3>本周</h3><span id="weekly-task-count" class="muted"></span></div><p id="weekly-task-range" class="muted week-range"></p><div class="week-chart"><div class="chart-legend muted"><span class="chart-done">已完成</span><span class="chart-todo">待办</span></div><ol id="week-chart-bars" aria-label="本周每日任务数量"></ol></div><div class="taskgroups"><div><div class="grouphead"><h3>WORK</h3><span id="weekly-work-count" class="muted"></span></div><ul id="weekly-work-tasks" class="tasks"></ul></div><div><div class="grouphead"><h3>STUDY</h3><span id="weekly-study-count" class="muted"></span></div><ul id="weekly-study-tasks" class="tasks"></ul></div></div></div></div><div class="sync"><button id="export-week">导出本周</button><a href="https://scnht3ai7sfh.feishu.cn/wiki/SXMtwRFYUiC5IrkfHO6cFNfwnvf" target="_blank" rel="noopener noreferrer">飞书记录</a></div>
+</section>
+<section aria-labelledby="fitness-title"><div class="sectionhead"><h2 id="fitness-title">健身计划</h2></div><div class="fitness-columns"><div class="fitness-today"><div class="column-title"><h3>今日安排</h3></div><div class="training" id="training" role="group" aria-label="今日训练部位"></div><div class="trainfoot"><button id="complete-training" class="primary">完成今日训练</button></div><details id="training-history-panel"><summary>训练记录</summary><ul id="training-history" class="history"></ul></details></div><div class="fitness-month"><div class="column-title"><h3>当月累计</h3><span id="training-month" class="muted"></span></div><p id="training-month-total" class="muted"></p><div id="training-month-counts" class="training-month-counts"></div></div></div></section>
+
+<footer><p id="storage-status" role="status"></p><div class="backup"><button class="textbutton" id="backup">备份全部记录</button><button class="textbutton" id="restore">导入备份</button><input id="restore-file" type="file" accept="application/json,.json" hidden></div></footer>
+</main>
+<dialog id="savings-dialog"><form id="savings-form"><div class="sectionhead"><h2>更新余额</h2><button id="savings-close" type="button">关闭</button></div><div class="authfields"><label>账户<select id="savings-account-select"><option value="">新增账户</option></select></label><label>账户名称<input id="savings-account-name" maxlength="60" required placeholder="例如：银行卡、支付宝"></label><label>类型<select id="savings-account-type"><option>活期</option><option>定期</option><option>其他</option></select></label><label>记录月份<input id="savings-record-month" type="month" min="2000-01" required></label><label>余额（元）<input id="savings-balance" type="number" inputmode="decimal" min="0" max="10000000000" step="0.01" required placeholder="填写实际余额"></label></div><p id="savings-error" class="autherror" role="alert"></p><button type="submit" class="primary">保存余额</button></form></dialog>
+<dialog id="savings-goal-dialog"><form id="savings-goal-form"><div class="sectionhead"><h2>存款目标</h2><button id="savings-goal-close" type="button">关闭</button></div><div class="authfields"><label>目标金额（元）<input id="savings-goal-amount" type="number" inputmode="decimal" min="0.01" max="10000000000" step="0.01" required></label><label>目标月份<input id="savings-goal-month" type="month" min="2000-01" required></label></div><p id="savings-goal-error" class="autherror" role="alert"></p><div class="actions"><button type="button" id="savings-goal-clear">清除目标</button><button type="submit" class="primary">保存目标</button></div></form></dialog>
+<dialog id="edit-dialog"><form id="edit-form"><h2>编辑任务</h2><textarea id="edit-text" required maxlength="4000" aria-label="任务内容"></textarea><div class="actions"><button id="delete-task" type="button" class="danger">删除任务</button><button id="cancel-edit" type="button">取消</button><button class="primary" type="submit">保存</button></div></form></dialog>
+
+<dialog id="auth-dialog"><form id="auth-form"><div class="sectionhead"><h2 id="auth-title">登录 routine</h2><button id="auth-close" type="button">关闭</button></div><div class="authfields"><label>账号<input id="auth-username" autocomplete="username" minlength="3" maxlength="40" required placeholder="3–40 位文字或数字"></label><label>密码<input id="auth-password" type="password" autocomplete="current-password" maxlength="128" required placeholder="注册时至少 10 位"></label><label id="auth-confirm-label" hidden>确认密码<input id="auth-confirm" type="password" autocomplete="new-password" maxlength="128"></label><label id="auth-recovery-label" hidden>恢复码<input id="auth-recovery" autocomplete="off" maxlength="128" spellcheck="false"></label></div><p id="registration-note" class="muted" hidden>仅凭你的专属注册链接注册。密码由你设置，注册后请保存一次性显示的恢复码。</p><p id="auth-error" class="autherror" role="alert"></p><button id="auth-submit" class="primary" type="submit">登录</button><div class="authmodes"><button type="button" class="textbutton" data-auth-mode="login">已有账号</button><button type="button" class="textbutton" data-auth-mode="recover">忘记密码</button></div></form></dialog>
+<dialog id="recovery-dialog"><h2>保存账号恢复码</h2><p>账号：<strong id="recovery-account"></strong></p><p>恢复码只显示这一次。忘记密码时，用它重新设置密码；请保存在你自己的密码管理器或安全位置。</p><textarea id="recovery-code" class="recoverycode" rows="3" readonly aria-label="账号恢复码"></textarea><button id="recovery-download">下载恢复码</button><label class="ack"><input id="recovery-ack" type="checkbox">我已保存恢复码</label><button id="recovery-done" class="primary" disabled>继续使用 routine</button></dialog>
+<dialog id="conflict-dialog"><h2>选择冲突记录的版本</h2><p id="conflict-description"></p><div class="actions"><button id="conflict-backup">备份本机记录</button><button id="conflict-local">冲突项保留本机</button><button id="conflict-remote">冲突项使用云端</button></div></dialog>
+
+<div id="notice" role="status" hidden></div>
+<script>
+'use strict';
+const validWorkTime=value=>typeof value==='string'&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(value);
+function workDurationHours(start,end){if(!validWorkTime(start)||!validWorkTime(end)||start===end)return NaN;const minutes=value=>Number(value.slice(0,2))*60+Number(value.slice(3));return((minutes(end)-minutes(start)+1440)%1440)/60}
+function workSchedule(settings){
+ const totalHours=workDurationHours(settings.startTime,settings.endTime);
+ if(!Number.isFinite(totalHours))return{configured:false,reason:'请填写不同的上班和下班时间'};
+ const minutes=t=>Number(t.slice(0,2))*60+Number(t.slice(3)),totalMinutes=Math.round(totalHours*60);
+ let lunchMinutes=0,lunchOffset=0;
+ if(settings.lunchStart!==undefined||settings.lunchEnd!==undefined){
+  if(settings.lunchStart!==''||settings.lunchEnd!==''){
+   const duration=workDurationHours(settings.lunchStart,settings.lunchEnd);
+   if(!Number.isFinite(duration))return{configured:false,reason:'请填写有效的午休开始和结束时间'};
+   lunchMinutes=Math.round(duration*60);lunchOffset=(minutes(settings.lunchStart)-minutes(settings.startTime)+1440)%1440;
+   if(lunchOffset+lunchMinutes>totalMinutes||lunchMinutes>=totalMinutes)return{configured:false,reason:'午休须在上下班时段内，并保留计薪时间'};
+  }
+ }
+ return{configured:true,totalHours,hours:(totalMinutes-lunchMinutes)/60,lunchMinutes,lunchOffset};
+}
+// Mainland China standard payroll basis: 人社部发〔2025〕2号.
+const STATUTORY_DAYS=21.75,STATUTORY_HOURS=8;
+const HOLIDAY_CALENDARS={
+ '2026':{off:['01-01/01-03','02-15/02-23','04-04/04-06','05-01/05-05','06-19/06-21','09-25/09-27','10-01/10-07'],work:['01-04','02-14','02-28','05-09','09-20','10-10'],paid:['01-01','02-16','02-17','02-18','02-19','04-05','05-01','05-02','06-19','09-25','10-01','10-02','10-03']},
+ '2027':{off:['01-01/01-03','02-05/02-13','04-03/04-05','05-01/05-05','06-09/06-09','09-15/09-15','10-01/10-07'],work:['01-31','02-14','05-08','09-26','10-09'],paid:['01-01','02-05','02-06','02-07','02-08','04-05','05-01','05-02','06-09','09-15','10-01','10-02','10-03']}
+};
+// Sources: gov.cn 2026 holiday notice; Xinhua 2026-11-05 2027 notice.
+function statutoryDay(date){
+ const calendar=HOLIDAY_CALENDARS[date.slice(0,4)],md=date.slice(5),weekday=new Date(date+'T12:00:00+08:00').getUTCDay();
+ if(!calendar)return{kind:weekday===0||weekday===6?'rest':'work',label:'暂按周一至周五 · 该年调休日历待更新',calendarKnown:false};
+ if(calendar.paid.includes(md))return{kind:'holiday',label:'法定带薪假日',calendarKnown:true};
+ if(calendar.work.includes(md))return{kind:'work',label:'调休工作日',calendarKnown:true};
+ if(calendar.off.some(range=>{const [a,b]=range.split('/');return md>=a&&md<=b})||weekday===0||weekday===6)return{kind:'rest',label:'休息日',calendarKnown:true};
+ return{kind:'work',label:'标准工作日',calendarKnown:true};
+}
+function earningsForDay(settings,date,now=Date.now()){
+ const schedule=workSchedule(settings);if(!schedule.configured)return schedule;
+ const {totalHours,lunchMinutes,lunchOffset}=schedule,hours=STATUTORY_HOURS,day=statutoryDay(date);
+ const start=Date.parse(date+'T'+settings.startTime+':00+08:00'),end=start+totalHours*3600000;
+ const lunchStartAt=start+lunchOffset*60000,lunchEndAt=lunchStartAt+lunchMinutes*60000;
+ const span=Math.max(0,Math.min(end,now)-start),pause=Math.max(0,Math.min(lunchEndAt,now)-lunchStartAt);
+ const elapsed=day.kind==='work'?Math.min(hours,(span-pause)/3600000):0;
+ const daily=settings.salary/STATUTORY_DAYS,rate=daily/hours;
+ return{...schedule,hours,day,start,end,lunchStartAt,lunchEndAt,elapsed,earned:day.kind==='holiday'?daily:rate*elapsed,rate,progress:elapsed/hours,overnight:settings.endTime<settings.startTime,phase:day.kind==='rest'?'rest':day.kind==='holiday'?'holiday':now<start?'before':now>=end||elapsed>=hours?'after':lunchMinutes&&now>=lunchStartAt&&now<lunchEndAt?'lunch':'during'};
+}
+
+
+let KEY='weijing.routine.v1', TZ='Asia/Shanghai', plans=['肩背','腿臀','胸手臂'];
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dateKey=(t=Date.now())=>new Intl.DateTimeFormat('sv-SE',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(t));
+const validDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
+const freshSavings=()=>({accounts:{},balances:{},goal:null});
+const validSavingsMonth=m=>typeof m==='string'&&/^(?:20|21)\d{2}-(?:0[1-9]|1[0-2])$/.test(m);
+function parseSavingsMoney(value){const text=String(value).trim();if(!/^\d{1,10}(?:\.\d{1,2})?$/.test(text))throw Error('金额须为非负数，最多两位小数');const [whole,decimal='']=text.split('.');const cents=Number(whole)*100+Number(decimal.padEnd(2,'0'));if(cents>1e12)throw Error('金额超出支持范围');return cents}
+function cleanSavings(value){
+ if(value===undefined)return freshSavings();
+ const obj=x=>x!==null&&typeof x==='object'&&!Array.isArray(x),amount=n=>Number.isSafeInteger(n)&&n>=0&&n<=1e12;
+ if(!obj(value)||!obj(value.accounts)||!obj(value.balances)||Object.keys(value.accounts).length>100||Object.keys(value.balances).length>20000)throw Error('存款记录格式不正确');
+ const accounts=Object.create(null),balances=Object.create(null);
+ for(const [id,a] of Object.entries(value.accounts)){if(!/^[0-9a-f-]{36}$/.test(id)||!obj(a)||typeof a.name!=='string'||!a.name.trim()||a.name.trim().length>60||!['活期','定期','其他'].includes(a.type))throw Error('存款账户格式不正确');accounts[id]={name:a.name.trim(),type:a.type}}
+ for(const [id,b] of Object.entries(value.balances)){if(!obj(b)||!Object.hasOwn(accounts,b.accountId)||!validSavingsMonth(b.month)||id!==b.accountId+':'+b.month||!amount(b.cents))throw Error('月度余额格式不正确');balances[id]={accountId:b.accountId,month:b.month,cents:b.cents}}
+ let goal=null;if(value.goal!==null){if(!obj(value.goal)||!amount(value.goal.cents)||value.goal.cents===0||!validSavingsMonth(value.goal.month))throw Error('存款目标格式不正确');goal={cents:value.goal.cents,month:value.goal.month}}
+ return{accounts,balances,goal};
+}
+function savingsSnapshot(s,month){const balances=Object.values(s.balances),accounts=Object.entries(s.accounts).map(([id,a])=>{const last=balances.filter(b=>b.accountId===id&&b.month<=month).sort((x,y)=>y.month.localeCompare(x.month))[0];return{id,...a,cents:last?.cents??null,recordedMonth:last?.month??null}});return{month,accounts,total:accounts.reduce((n,a)=>n+(a.cents??0),0),known:accounts.filter(a=>a.cents!==null).length,updated:accounts.filter(a=>a.recordedMonth===month).length}}
+function savingsTrend(s,through){return [...new Set(Object.values(s.balances).filter(b=>b.month<=through).map(b=>b.month))].sort().map(month=>savingsSnapshot(s,month))}
+function savingsChange(s,month){const [year,m]=month.split('-').map(Number),previous=m===1?`${year-1}-12`:`${year}-${String(m-1).padStart(2,'0')}`,a=savingsSnapshot(s,previous),b=savingsSnapshot(s,month);const ids=snap=>snap.accounts.filter(x=>x.cents!==null).map(x=>x.id).sort().join(',');return a.known&&ids(a)===ids(b)?{cents:b.total-a.total,previous}:null}
+
+const fresh=()=>({version:1,settings:{salary:0,days:21.75,hours:8},shifts:[],tasks:[],training:[],savings:freshSavings()});
+const validSettings=s=>s&&Number.isFinite(s.salary)&&s.salary>=0&&s.salary<=1e8&&Number.isFinite(s.days)&&s.days>=1&&s.days<=31&&Number.isFinite(s.hours)&&s.hours>=1/60&&s.hours<=24&&((s.startTime===undefined&&s.endTime===undefined&&((s.lunchStart===undefined&&s.lunchEnd===undefined)||(s.lunchStart===''&&s.lunchEnd==='')))||workSchedule(s).configured);
+function validate(s){if(!s||s.version!==1||!validSettings(s.settings)||!['shifts','tasks','training'].every(k=>Array.isArray(s[k])&&s[k].length<100000))throw Error('备份格式不正确');
+const ids=new Set();for(const t of s.tasks){if(typeof t.id!=='string'||ids.has(t.id)||!['WORK','STUDY'].includes(t.category)||typeof t.text!=='string'||!t.text.trim()||t.text.length>4000||!validDate(t.date)||typeof t.done!=='boolean'||!Number.isFinite(t.createdAt)||!(t.completedAt===null||Number.isFinite(t.completedAt)))throw Error('任务记录不正确');ids.add(t.id)}
+const shiftDates=new Set();for(const t of s.shifts){if(!validDate(t.date)||shiftDates.has(t.date)||!Number.isFinite(t.start)||dateKey(t.start)!==t.date||!(t.end===null||Number.isFinite(t.end)&&t.end>=t.start)||!validSettings(t.settings))throw Error('打卡记录不正确');shiftDates.add(t.date)}if(s.shifts.filter(x=>x.end===null).length>1)throw Error('只能有一个进行中的打卡');
+const trainDates=new Set();for(const t of s.training){if(!validDate(t.date)||trainDates.has(t.date)||!Number.isInteger(t.plan)||t.plan<0||t.plan>2||!Number.isFinite(t.completedAt))throw Error('训练记录不正确');trainDates.add(t.date)}s.savings=cleanSavings(s.savings);return s}
+let state=fresh(), storageError=false, selected=dateKey(), selectedPlan=0, editing=null, noticeTimer;
+// Private records are loaded only after the server verifies this account.
+function notify(message){$('#notice').textContent=message;$('#notice').hidden=false;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>$('#notice').hidden=true,4500)}
+function save(){if(storageError){notify('记录无法读取，请先备份并导入有效记录');return false}try{localStorage.setItem(KEY,JSON.stringify(state));return true}catch{notify('保存失败：浏览器空间不足或禁止存储，请立即备份');$('#storage-status').textContent='本次记录未保存，请立即备份，避免刷新后丢失。';return false}}
+const stamp=t=>new Intl.DateTimeFormat('zh-CN',{timeZone:TZ,hour:'2-digit',minute:'2-digit'}).format(new Date(t));
+const duration=h=>{const minutes=Math.floor(h*60+1e-7);return `${Math.floor(minutes/60)} 小时 ${minutes%60} 分`};
+const money=n=>'¥ '+n.toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
+function week(date){const d=new Date(date+'T12:00:00+08:00'),day=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()-day);const start=dateKey(d);d.setUTCDate(d.getUTCDate()+6);return{start,end:dateKey(d)}}
+function updateClock(){const settings=state.settings,work=earningsForDay(settings,selected);if(!work.configured){$('#work-status').textContent='待设置';$('#work-window').textContent='请设置上下班时间';$('#earned').textContent='¥ —';$('#paid-time').textContent='';$('#duration').textContent='';$('#rate').textContent='';$('#work-progress').style.width='0%';return}$('#work-status').textContent=work.phase==='rest'?'休息日':work.phase==='holiday'?'法定带薪假日':work.phase==='before'?'尚未到上班时间':work.phase==='after'?'当日累计已结束':work.phase==='lunch'?'午休中':'收入累计中';$('#work-window').textContent=`${work.day.kind==='work'||!work.day.calendarKnown?work.day.label+' · ':''}${settings.startTime} – ${work.overnight?'次日 ':''}${settings.endTime} · 标准工时 ${duration(work.hours)}${work.lunchMinutes?' · 午休 '+settings.lunchStart+' – '+settings.lunchEnd:''}`;$('#earned').textContent=settings.salary?money(work.earned):'¥ —';$('#paid-time').textContent='已累计 '+duration(work.elapsed);$('#duration').textContent=work.day.kind==='work'?Math.round(work.progress*100)+'%':'';$('#rate').textContent=settings.salary?`折算时薪 ${money(work.rate)} / 小时`:'先填写月薪，才能计算金额';$('#work-progress').style.width=(work.progress*100)+'%'}
+function taskMarkup(t,weekly=false){return `<li class="task ${t.done?'done':''}"><label><input type="checkbox" data-task="${esc(t.id)}" ${t.done?'checked':''}><span class="task-copy">${weekly?`<time datetime="${t.date}">${t.date}</time>`:''}<span class="task-text">${esc(t.text)}</span></span></label><button class="edit" data-edit="${esc(t.id)}" aria-label="编辑任务：${esc(t.text.slice(0,40))}">编辑</button></li>`}
+function taskList(items, weekly) {
+ if (!items.length) return '<li class="empty">暂无任务</li>';
+ const pending = items.filter(task => !task.done);
+ const completed = items.filter(task => task.done);
+ const group = (name, tasks) => tasks.length
+  ? `<li class="task-list-label" aria-hidden="true">${name}</li>${tasks.map(task => taskMarkup(task, weekly)).join('')}`
+  : '';
+ return group('待办', pending) + group('已完成', completed);
+}
+
+function renderWeekChart(tasks, start) {
+ const days = ['一', '二', '三', '四', '五', '六', '日'];
+ const monday = Date.parse(start + 'T00:00:00Z');
+ const counts = days.map((day, offset) => {
+  const date = new Date(monday + offset * 86400000).toISOString().slice(0, 10);
+  const items = tasks.filter(task => task.date === date);
+  return {day, date, total:items.length, done:items.filter(task => task.done).length};
+ });
+ const scale = Math.max(1, ...counts.map(day => day.total));
+ $('#week-chart-bars').innerHTML = counts.map(({day, date, total, done}) => {
+  const label = `${date}，已完成 ${done} 项，待办 ${total-done} 项`;
+  return `<li><span class="week-chart-column" role="img" aria-label="${label}" title="${label}">
+   <span class="week-chart-meter" aria-hidden="true"><i class="chart-done" style="height:${100*done/scale}%"></i><i class="chart-todo" style="height:${100*(total-done)/scale}%"></i></span>
+   <span aria-hidden="true">${day}</span></span></li>`;
+ }).join('');
+}
+
+function renderTasks() {
+ const daily = state.tasks.filter(task => task.date === selected);
+ const {start, end} = week(selected);
+ const weekly = state.tasks.filter(task => task.date >= start && task.date <= end)
+  .toSorted((a,b) => a.date.localeCompare(b.date) || a.createdAt-b.createdAt);
+ const completed = tasks => tasks.filter(task => task.done).length;
+ $('#daily-task-count').textContent = `${completed(daily)} / ${daily.length} 已完成`;
+ $('#daily-task-progress').max = Math.max(1, daily.length);
+ $('#daily-task-progress').value = completed(daily);
+ $('#weekly-task-count').textContent = `${completed(weekly)} / ${weekly.length} 已完成`;
+ $('#weekly-task-range').textContent = `${start} 至 ${end}`;
+ renderWeekChart(weekly, start);
+ for (const [prefix, tasks, isWeekly] of [['', daily, false], ['weekly-', weekly, true]]) {
+  for (const category of ['WORK', 'STUDY']) {
+   const key = prefix + category.toLowerCase();
+   const items = tasks.filter(task => task.category === category);
+   $('#' + key + '-count').textContent = `${completed(items)} / ${items.length}`;
+   $('#' + key + '-tasks').innerHTML = taskList(items, isWeekly);
+  }
+ }
+}
+function renderTraining(reset=true){const completed=state.training.find(x=>x.date===selected),latest=state.training.toSorted((a,b)=>b.date.localeCompare(a.date))[0],next=latest?(latest.plan+1)%3:0;if(reset)selectedPlan=completed?completed.plan:next;$('#training').innerHTML=plans.map((p,i)=>`<button type="button" data-plan="${i}" aria-pressed="${selectedPlan===i}" ${completed?'disabled':''}><strong>${p}</strong>${completed&&completed.plan===i?'<small>已完成</small>':i===next?'<small>建议</small>':''}</button>`).join('');$('#complete-training').textContent=completed?'撤销今日完成':'完成今日训练';$('#complete-training').disabled=selected>dateKey()||storageError;$('#training-history').innerHTML=state.training.length?state.training.toSorted((a,b)=>b.date.localeCompare(a.date)).slice(0,30).map(t=>`<li>${t.date} · ${plans[t.plan]}</li>`).join(''):'<li class="muted">暂无记录</li>';const month=selected.slice(0,7),records=state.training.filter(t=>t.date.slice(0,7)===month),counts=plans.map((_,i)=>records.filter(t=>t.plan===i).length),maximum=Math.max(...counts,1);$('#training-month').textContent=month.replace('-','年')+'月';$('#training-month-total').textContent=`本月共完成 ${records.length} 次训练`;$('#training-month-counts').innerHTML=plans.map((plan,i)=>`<div class="training-stat"><div class="training-stat-head"><span>${plan}</span><strong>${counts[i]} <small>次</small></strong></div><div class="training-stat-track" aria-hidden="true"><i style="width:${counts[i]/maximum*100}%"></i></div></div>`).join('');}
+function render(){updateClock();renderTasks();renderTraining();renderSavings()}
+$('#date').value=selected;$('#date').max=dateKey();$('#date').onchange=e=>{if(!validDate(e.target.value)||e.target.value>dateKey()){e.target.value=selected;return}selected=e.target.value;render()};
+function fillLunchSettings(){const enabled=!!(state.settings.lunchStart&&state.settings.lunchEnd);$('#lunch-enabled').checked=enabled;$('#lunchStart').value=state.settings.lunchStart||'12:00';$('#lunchEnd').value=state.settings.lunchEnd||'13:00';$('#lunchStart').disabled=!enabled;$('#lunchEnd').disabled=!enabled}
+$('#lunch-enabled').onchange=()=>{const enabled=$('#lunch-enabled').checked;$('#lunchStart').disabled=!enabled;$('#lunchEnd').disabled=!enabled};
+$('#salary').value=state.settings.salary||'';$('#days').value=STATUTORY_DAYS;$('#startTime').value=state.settings.startTime||'09:00';$('#endTime').value=state.settings.endTime||'18:00';fillLunchSettings();$('#salary-settings').open=false;
+$('#settings').onsubmit=e=>{e.preventDefault();const startTime=$('#startTime').value,endTime=$('#endTime').value,enabled=$('#lunch-enabled').checked;const next={salary:Number($('#salary').value),days:STATUTORY_DAYS,hours:workDurationHours(startTime,endTime),startTime,endTime,lunchStart:enabled?$('#lunchStart').value:'',lunchEnd:enabled?$('#lunchEnd').value:''};if(enabled&&(!validWorkTime(next.lunchStart)||!validWorkTime(next.lunchEnd))){notify('请填写午休开始和结束时间');return}const schedule=workSchedule(next);if(!schedule.configured){notify(schedule.reason);return}next.hours=schedule.hours;if(!validSettings(next)){notify('请检查工资与工作时间设置');return}state.settings=next;if(save()){notify('设置已保存，午休期间将暂停累计收入');$('#salary-settings').open=false}updateClock()};
+document.querySelectorAll('.add').forEach(form=>form.onsubmit=e=>{e.preventDefault();const text=form.querySelector('textarea').value.trim();if(!text||storageError)return;state.tasks.push({id:crypto.randomUUID(),category:form.dataset.category,text,date:selected,done:false,createdAt:Date.now(),completedAt:null});if(save())form.reset();renderTasks()});
+document.addEventListener('change',e=>{if(!e.target.matches('[data-task]'))return;const task=state.tasks.find(x=>x.id===e.target.dataset.task);if(!task||storageError){renderTasks();return}task.done=e.target.checked;task.completedAt=task.done?Date.now():null;save();renderTasks()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-edit]');if(b){editing=b.dataset.edit;$('#edit-text').value=state.tasks.find(x=>x.id===editing).text;$('#edit-dialog').showModal();$('#edit-text').focus()}const plan=e.target.closest('[data-plan]');if(plan&&!state.training.some(x=>x.date===selected)){selectedPlan=Number(plan.dataset.plan);renderTraining(false)}});
+$('#cancel-edit').onclick=()=>$('#edit-dialog').close();$('#edit-form').onsubmit=e=>{e.preventDefault();const text=$('#edit-text').value.trim(),task=state.tasks.find(x=>x.id===editing);if(!task||!text||storageError)return;task.text=text;save();$('#edit-dialog').close();renderTasks()};$('#delete-task').onclick=()=>{if(storageError||!confirm('删除这项任务？'))return;state.tasks=state.tasks.filter(x=>x.id!==editing);save();$('#edit-dialog').close();renderTasks()};
+$('#complete-training').onclick=()=>{if(storageError||selected>dateKey())return;const i=state.training.findIndex(x=>x.date===selected);if(i>=0){if(!confirm('撤销这天的训练完成记录？'))return;state.training.splice(i,1)}else state.training.push({date:selected,plan:selectedPlan,completedAt:Date.now()});save();renderTraining()};
+function download(name,text,type){const url=URL.createObjectURL(new Blob([text],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$('#export-week').onclick=()=>{const w=week(selected),tasks=state.tasks.filter(t=>t.date>=w.start&&t.date<=w.end).toSorted((a,b)=>a.date.localeCompare(b.date)||a.createdAt-b.createdAt);let text=`# routine · ${w.start} 至 ${w.end}\n\n`;for(const category of ['WORK','STUDY']){text+=`## ${category}\n\n`;const list=tasks.filter(t=>t.category===category);text+=list.length?list.map(t=>`- [${t.done?'x':' '}] ${t.date} · ${t.text.replace(/\n/g,'\n  ')}\n`).join(''):'本周暂无记录。\n';text+='\n'}download(`routine-${w.start}.md`,text,'text/markdown;charset=utf-8');notify('本周任务已导出')};
+$('#backup').onclick=()=>{const text=storageError?localStorage.getItem(KEY)||'{}':JSON.stringify(state,null,2);download(`routine-backup-${dateKey()}.json`,text,'application/json')};$('#restore').onclick=()=>$('#restore-file').click();$('#restore-file').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>20e6)throw Error('备份文件过大');const imported=JSON.parse(await file.text());if(imported.savings===undefined)imported.savings=state.savings;const data=validate(imported);if(!confirm(`导入 ${data.tasks.length} 项任务、${data.shifts.length} 条打卡、${data.training.length} 条训练记录，以及存款数据？将替换本机现有记录，建议先备份。`))return;state=data;storageError=false;if(save()){render();notify('备份已导入，正在同步')}}catch(err){notify('导入失败：'+err.message)}finally{e.target.value=''}};
+window.addEventListener('storage',e=>{if(e.key!==KEY)return;try{state=e.newValue?validate(JSON.parse(e.newValue)):fresh();storageError=false;render();notify('已更新其他标签页的记录')}catch{notify('其他标签页的记录格式异常，请备份')}});
+setInterval(()=>{const today=dateKey();$('#date').max=today;updateClock()},1000);let savingsMonth = dateKey().slice(0, 7);
+let savingsVisible = false;
+
+function setSavingsVisibility(visible) {
+ savingsVisible = Boolean(visible && cloudSession);
+ const toggle = $('#savings-visibility');
+ toggle.textContent = savingsVisible ? '隐藏余额' : '显示余额';
+ toggle.setAttribute('aria-expanded', String(savingsVisible));
+ $('#savings-mask').hidden = savingsVisible;
+ $('#savings-content').hidden = !savingsVisible;
+
+ if (savingsVisible) {
+  renderSavings();
+  return;
+ }
+ $('#savings-details').open = false;
+ for (const id of ['savings-dialog', 'savings-goal-dialog']) {
+  if ($('#' + id).open) $('#' + id).close();
+ }
+ for (const id of ['savings-total', 'savings-change', 'savings-note', 'savings-goal-text', 'savings-goal-note', 'savings-error', 'savings-goal-error']) {
+  $('#' + id).textContent = '';
+ }
+ for (const id of ['savings-trend', 'savings-accounts', 'savings-account-select']) {
+  $('#' + id).innerHTML = '';
+ }
+ for (const id of ['savings-account-name', 'savings-balance', 'savings-goal-amount']) {
+  $('#' + id).value = '';
+ }
+ $('#savings-goal-progress').style.width = '0%';
+}
+
+$('#savings-visibility').onclick = () => setSavingsVisibility(!savingsVisible);
+const savingsMoney=cents=>money(cents/100);
+function renderSavings(){
+ if (!savingsVisible) return;
+ const s=state.savings||freshSavings(),snapshot=savingsSnapshot(s,savingsMonth),change=savingsChange(s,savingsMonth),trend=savingsTrend(s,savingsMonth);
+ $('#savings-month').value=savingsMonth;$('#savings-total').textContent=snapshot.known?savingsMoney(snapshot.total):'¥ —';
+ $('#savings-note').textContent=snapshot.known?`${savingsMonth} · ${snapshot.updated}/${snapshot.accounts.length} 个账户已更新`:'暂无余额';
+ $('#savings-change').textContent=change?`较上月${change.cents>=0?'增加':'减少'} ${savingsMoney(Math.abs(change.cents))}`:'';
+ const goal=s.goal;$('#savings-goal-text').textContent=goal?`目标 ${savingsMoney(goal.cents)} · ${goal.month} 前`:'还没设目标';$('#savings-goal-note').textContent=goal?(snapshot.known?(snapshot.total>=goal.cents?'已达到目标':`还差 ${savingsMoney(goal.cents-snapshot.total)}`):'记录余额后显示目标进度'):'';$('#savings-goal-progress').style.width=goal&&snapshot.known?Math.min(100,snapshot.total/goal.cents*100)+'%':'0%';
+ $('#savings-accounts').innerHTML=snapshot.accounts.length?snapshot.accounts.map(a=>{const history=Object.values(s.balances).filter(b=>b.accountId===a.id).sort((a,b)=>b.month.localeCompare(a.month));return `<details class="savings-account"><summary><span class="savings-account-name">${esc(a.name)}</span><span class="savings-type">${a.type}</span><strong>${a.cents===null?'未记录':savingsMoney(a.cents)}</strong><span class="muted">${a.cents!==null&&snapshot.total?Math.round(a.cents/snapshot.total*100)+'%':'—'}</span></summary><div class="split"><span class="muted">${a.recordedMonth?(a.recordedMonth===savingsMonth?'本月已更新':'沿用 '+a.recordedMonth+' 的余额'):'本月及以前尚无余额'}</span><button type="button" data-savings-edit="${a.id}">更新此账户</button></div><ul class="history">${history.length?history.map(b=>`<li>${b.month} · ${savingsMoney(b.cents)} <button type="button" class="textbutton" data-savings-edit="${a.id}" data-savings-month="${b.month}">修改</button></li>`).join(''):'<li class="muted">还没有记录。</li>'}</ul></details>`}).join(''):'<p class="empty">暂无账户</p>';
+ $('#savings-trend').innerHTML=trend.length<2?'<p class="empty">暂无月度对比</p>':`<div class="savings-bars" role="img" aria-label="已记录月份的存款合计；缺失账户沿用之前余额">${trend.slice(-12).map(t=>`<div class="savings-bar"><span>${esc(savingsMoney(t.total))}</span><i style="height:${Math.max(2,t.total/Math.max(...trend.slice(-12).map(x=>x.total),1)*100)}px"></i><span>${t.month}</span></div>`).join('')}</div><details><summary>查看月度数据</summary><table class="savings-table"><thead><tr><th>月份</th><th>余额合计</th><th>较上月变化</th></tr></thead><tbody>${trend.map(t=>{const c=savingsChange(s,t.month);return`<tr><td>${t.month}</td><td>${savingsMoney(t.total)}</td><td>${c?(c.cents>=0?'+':'−')+savingsMoney(Math.abs(c.cents)):'暂无可比数据'}</td></tr>`}).join('')}</tbody></table></details>`;
+}
+function openSavings(accountId='',month=savingsMonth){if(!cloudSession||!savingsVisible)return;const s=state.savings||freshSavings(),account=s.accounts[accountId],record=s.balances[accountId+':'+month];$('#savings-account-select').innerHTML='<option value="">新增账户</option>'+Object.entries(s.accounts).map(([id,a])=>`<option value="${id}">${esc(a.name)}</option>`).join('');$('#savings-account-select').value=accountId;$('#savings-record-month').value=month;$('#savings-record-month').max=dateKey().slice(0,7);$('#savings-account-name').value=account?.name||'';$('#savings-account-type').value=account?.type||'活期';$('#savings-balance').value=record?(record.cents/100).toFixed(2):'';$('#savings-error').textContent='';if(!$('#savings-dialog').open)$('#savings-dialog').showModal()}
+$('#savings-update').onclick=()=>openSavings();$('#savings-close').onclick=()=>$('#savings-dialog').close();
+$('#savings-account-select').onchange=()=>openSavings($('#savings-account-select').value,$('#savings-record-month').value||savingsMonth);
+$('#savings-record-month').onchange=()=>{const id=$('#savings-account-select').value,b=state.savings?.balances[id+':'+$('#savings-record-month').value];$('#savings-balance').value=b?(b.cents/100).toFixed(2):''};
+$('#savings-month').onchange=()=>{const month=$('#savings-month').value;if(validSavingsMonth(month)&&month<=dateKey().slice(0,7)){savingsMonth=month;renderSavings()}else{$('#savings-month').value=savingsMonth;notify('请选择当前或过去的月份')}};
+$('#savings-accounts').onclick=event=>{const button=event.target.closest('[data-savings-edit]');if(button)openSavings(button.dataset.savingsEdit,button.dataset.savingsMonth||savingsMonth)};
+$('#savings-form').onsubmit=event=>{event.preventDefault();if(!cloudSession||!savingsVisible)return;try{const s=cleanSavings(state.savings),id=$('#savings-account-select').value||crypto.randomUUID(),month=$('#savings-record-month').value,name=$('#savings-account-name').value.trim();if(!validSavingsMonth(month)||month>dateKey().slice(0,7))throw Error('只能记录当前或过去的月份');if(s.balances[id+':'+month]&&!confirm('这个账户该月已有余额，确认替换？'))return;s.accounts[id]={name,type:$('#savings-account-type').value};s.balances[id+':'+month]={accountId:id,month,cents:parseSavingsMoney($('#savings-balance').value)};const cleaned=cleanSavings(s),previous=state.savings;state.savings=cleaned;if(!save()){state.savings=previous;return}savingsMonth=month;renderSavings();$('#savings-dialog').close();notify('余额已保存，正在同步')}catch(error){$('#savings-error').textContent=error.message}};
+$('#savings-goal-open').onclick=()=>{if(!cloudSession||!savingsVisible)return;const g=state.savings?.goal;$('#savings-goal-amount').value=g?(g.cents/100).toFixed(2):'';$('#savings-goal-month').value=g?.month||dateKey().slice(0,7);$('#savings-goal-error').textContent='';$('#savings-goal-dialog').showModal()};$('#savings-goal-close').onclick=()=>$('#savings-goal-dialog').close();
+$('#savings-goal-form').onsubmit=event=>{event.preventDefault();if(!cloudSession||!savingsVisible)return;try{const s=cleanSavings(state.savings);s.goal={cents:parseSavingsMoney($('#savings-goal-amount').value),month:$('#savings-goal-month').value};const previous=state.savings;state.savings=cleanSavings(s);if(!save()){state.savings=previous;return}renderSavings();$('#savings-goal-dialog').close()}catch(error){$('#savings-goal-error').textContent=error.message}};
+$('#savings-goal-clear').onclick=()=>{if(!cloudSession||!savingsVisible||!confirm('清除存款目标？账户和月度余额会保留。'))return;const previous=state.savings;state.savings={...cleanSavings(state.savings),goal:null};if(!save()){state.savings=previous;return}renderSavings();$('#savings-goal-dialog').close()};
+
+render();
+</script>
+<script>
+const clone=value=>value===undefined?undefined:JSON.parse(JSON.stringify(value));
+const canonical=value=>value===undefined?'undefined':JSON.stringify(value,(_key,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
+const sameRecord=(a,b)=>canonical(a)===canonical(b);
+function mergeCloud(base,local,remote,policy){
+  const conflicts=[];
+  function atom(b,l,r,path){if(sameRecord(l,b))return clone(r);if(sameRecord(r,b)||sameRecord(l,r))return clone(l);if([b,l,r].every(x=>x&&typeof x==='object'&&!Array.isArray(x))){const out=Object.create(null);for(const k of new Set([...Object.keys(b),...Object.keys(l),...Object.keys(r)])){const v=atom(b[k],l[k],r[k],path+'.'+k);if(v!==undefined)out[k]=v}return out}conflicts.push(path);return clone(policy==='local'?l:r)}
+  const document={version:1,settings:atom(base.settings,local.settings,remote.settings,'settings')};
+  for(const [name,key] of [['tasks','id'],['shifts','date'],['training','date']]){const maps=[base,local,remote].map(s=>new Map(s[name].map(t=>[t[key],t]))),ids=new Set([...maps[2].keys(),...maps[1].keys(),...maps[0].keys()]);document[name]=[];for(const id of ids){const value=atom(maps[0].get(id),maps[1].get(id),maps[2].get(id),name+'.'+id);if(value!==undefined)document[name].push(value)}}
+  if(document.shifts.filter(t=>t.end===null).length>1){conflicts.push('shifts.active');if(policy)document.shifts=clone(policy==='local'?local.shifts:remote.shifts)}
+  const validTime=t=>typeof t==='string'&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(t);
+  if(document.settings.startTime!==undefined||document.settings.endTime!==undefined){
+    const good=s=>workSchedule(s).configured;
+    if(!good(document.settings)){conflicts.push('settings.schedule');if(policy){const chosen=policy==='local'?local.settings:remote.settings;for(const key of ['startTime','endTime','lunchStart','lunchEnd']){if(chosen[key]===undefined)delete document.settings[key];else document.settings[key]=chosen[key]}}}
+    if(good(document.settings)){document.settings.hours=workSchedule(document.settings).hours;for(let i=conflicts.length-1;i>=0;i--)if(conflicts[i]==='settings.hours')conflicts.splice(i,1)}
+  }
+  document.savings=atom(base.savings||freshSavings(),local.savings||freshSavings(),remote.savings||freshSavings(),'savings');
+  try{document.savings=cleanSavings(document.savings)}catch{conflicts.push('savings.integrity');if(policy)document.savings=clone((policy==='local'?local.savings:remote.savings)||freshSavings())}
+  return{document,conflicts:[...new Set(conflicts)]};
+}
+
+const CLOUD_API='https://weijing-routine-cloud.hypershell-6868.chatgpt.site';
+const GUEST_KEY='weijing.routine.v1',AUTH_KEY='weijing.routine.auth.v1';
+let cloudNeedsLogin=false,cloudSession=null,cloudBase=fresh(),cloudRevision=0,cloudDirty=false,cloudRunning=false,cloudAgain=false,cloudEpoch=0,cloudTimer,cloudConflict=null;
+const copyCloud=s=>JSON.parse(JSON.stringify(s));
+const cloudStatus=message=>$('#cloud-status').textContent=message;
+function privateGate(unlocked,message=''){$('#routine-app').hidden=!unlocked;$('#private-gate').hidden=unlocked;$('#private-status').textContent=message}
+function lockPrivate(message){++cloudEpoch;clearTimeout(cloudTimer);cloudSession=null;cloudConflict=null;cloudDirty=false;cloudNeedsLogin=true;KEY=GUEST_KEY;state=fresh();setSavingsVisibility(false);for(const id of ['edit-dialog','conflict-dialog','savings-dialog','savings-goal-dialog'])if($('#'+id).open)$('#'+id).close();cloudPaint();cloudUserLabel();privateGate(false,message)}
+function cloudMetadata(){try{localStorage.setItem(KEY+'.sync',JSON.stringify({base:cloudBase,revision:cloudRevision,dirty:cloudDirty}))}catch{cloudStatus('本机空间不足，请立即备份记录')}}
+function cloudPersist(){try{localStorage.setItem(KEY,JSON.stringify(state));cloudMetadata()}catch{cloudStatus('本机保存失败，请保持页面打开并备份')}}
+function cloudPaint(){render();if(!$('#settings').contains(document.activeElement)){for(const k of ['salary','days','startTime','endTime'])$('#'+k).value=(k==='days'?STATUTORY_DAYS:state.settings[k])||(k==='startTime'?'09:00':k==='endTime'?'18:00':'');fillLunchSettings()}}
+function cloudUserLabel(){$('#account-name').textContent=cloudSession?cloudSession.user.username:'尚未登录';$('#open-auth').textContent=cloudSession?'账号':'登录';$('#cloud-logout').hidden=!cloudSession;$('#sync-now').disabled=!cloudSession;$('#storage-status').textContent=''}
+async function cloudRequest(path,options={},token=cloudSession?.token){const response=await fetch(CLOUD_API+'/api/'+path,{...options,cache:'no-store',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Routine-Savings':'1',...(token?{Authorization:'Bearer '+token}:{}),...(options.headers||{})}});let data;try{data=await response.json()}catch{throw Error('云端服务暂时不可用，请稍后重试')}if(!response.ok){const error=Error(data.error||'同步失败');error.status=response.status;error.data=data;throw error}return data}
+function queueCloud(){if(!cloudSession)return;clearTimeout(cloudTimer);cloudTimer=setTimeout(()=>void synchronizeCloud(),350)}
+const saveBeforeCloud=save;
+save=function(){const ok=saveBeforeCloud();if(ok&&cloudSession){cloudDirty=true;cloudMetadata();cloudStatus(navigator.onLine?'待同步…':'离线 · 记录已保存本机');queueCloud()}return ok};
+function showCloudConflict(base,remote){cloudConflict={base:copyCloud(base),remote:copyCloud(remote)};cloudStatus('两台设备修改了同一记录，需要选择版本');$('#conflict-description').textContent='本机记录已保留。选择仅影响冲突内容，其余修改会自动合并。';if(!$('#conflict-dialog').open)$('#conflict-dialog').showModal()}
+function applyCloudRemote(remote){remote.document=validate(remote.document);const oldBase=cloudBase,merged=mergeCloud(oldBase,state,remote.document);if(merged.conflicts.length){showCloudConflict(oldBase,remote);return false}state=validate(merged.document);cloudBase=copyCloud(remote.document);cloudRevision=remote.revision;cloudDirty=!sameRecord(state,cloudBase);cloudPersist();cloudPaint();return true}
+async function synchronizeCloud(){if(!cloudSession||cloudConflict)return;if(cloudRunning){cloudAgain=true;return}if(!navigator.onLine){cloudStatus(cloudDirty?'离线 · 修改已保存本机':'离线 · 正在使用本机缓存');return}cloudRunning=true;const epoch=cloudEpoch,token=cloudSession.token;try{let rounds=0;do{cloudAgain=false;cloudStatus('正在同步…');if(cloudDirty){const snapshot=copyCloud(state);try{const response=await cloudRequest('document',{method:'PUT',body:JSON.stringify({revision:cloudRevision,document:snapshot})},token);if(epoch!==cloudEpoch)return;cloudBase=copyCloud(response.document);cloudRevision=response.revision;cloudDirty=!sameRecord(state,cloudBase);cloudMetadata()}catch(error){if(epoch!==cloudEpoch)return;if(error.status!==409)throw error;if(!applyCloudRemote(error.data))return}}else{const response=await cloudRequest('document',{},token);if(epoch!==cloudEpoch)return;if(!applyCloudRemote(response))return}rounds++}while((cloudDirty||cloudAgain)&&rounds<4);if(epoch===cloudEpoch){cloudStatus(cloudDirty?'仍有修改待同步':'已同步 · '+new Date().toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit',timeZone:TZ}));if(cloudDirty)queueCloud()}}catch(error){if(epoch!==cloudEpoch)return;if(error.status===401){lockPrivate('登录已过期，请重新登录。本机修改已保留。')}else cloudStatus((navigator.onLine?'同步未完成：':'离线：')+error.message+' · 本机记录已保留')}finally{cloudRunning=false}}
+async function setCloudSession(session,{offerMigration=false}={}){const epoch=++cloudEpoch;cloudConflict=null;let guest=null;const remote=await cloudRequest('document',{},session.token);remote.document=validate(remote.document);if(epoch!==cloudEpoch)return;if(offerMigration){try{const raw=localStorage.getItem(GUEST_KEY);if(raw)guest=validate(JSON.parse(raw))}catch{}}if(cloudSession?.user.id!==session.user.id)setSavingsVisibility(false);cloudSession=session;cloudNeedsLogin=false;KEY='weijing.routine.account.'+session.user.id;cloudBase=validate(copyCloud(remote.document));cloudRevision=remote.revision;cloudDirty=false;storageError=false;let cached=null,meta=null;try{const raw=localStorage.getItem(KEY);if(raw)cached=validate(JSON.parse(raw));const m=localStorage.getItem(KEY+'.sync');if(m)meta=JSON.parse(m)}catch{notify('这台设备的账号缓存无法读取，已保留原始备份');}
+if(cached&&meta&&Number.isSafeInteger(meta.revision)){try{cloudBase=validate(meta.base);cloudRevision=meta.revision;state=cached;cloudDirty=!!meta.dirty||!sameRecord(state,cloudBase)}catch{state=copyCloud(remote.document)}}else state=copyCloud(remote.document);
+try{localStorage.setItem(AUTH_KEY,JSON.stringify(session))}catch{notify('登录状态无法保存在本机，下次打开时需重新登录')}
+cloudUserLabel();cloudPaint();cloudPersist();privateGate(true);
+if(cached&&meta){if(!applyCloudRemote(remote))return}
+if(offerMigration&&guest&&(guest.settings.salary||guest.tasks.length||guest.shifts.length||guest.training.length||Object.keys(guest.savings?.balances||{}).length)&&confirm('要把这台设备原有的工作时间、任务、训练和工资设置合并到这个账号吗？原本机记录会保留备份。')){try{localStorage.setItem(GUEST_KEY+'.before-cloud',JSON.stringify(guest))}catch{}const merged=mergeCloud(fresh(),guest,state);if(merged.conflicts.length){state=guest;showCloudConflict(fresh(),{...remote,document:copyCloud(cloudBase)});cloudPersist();cloudPaint();return}state=validate(merged.document);cloudDirty=!sameRecord(state,cloudBase);cloudPersist();cloudPaint()}
+await synchronizeCloud()}
+let authMode='login',registrationInvite='';
+function showAuth(mode='login'){if(mode==='register'&&!registrationInvite)return;authMode=mode;$('#auth-title').textContent=mode==='register'?'注册 routine 账号':mode==='recover'?'恢复账号':'登录 routine';$('#auth-submit').textContent=mode==='register'?'注册并登录':mode==='recover'?'设置新密码':'登录';$('#auth-confirm-label').hidden=mode==='login';$('#auth-confirm').required=mode!=='login';$('#auth-recovery-label').hidden=mode!=='recover';$('#auth-recovery').required=mode==='recover';$('#auth-password').autocomplete=mode==='login'?'current-password':'new-password';$('#auth-password').minLength=mode==='login'?1:10;$('#auth-error').textContent='';$('#registration-note').hidden=mode!=='register';if(cloudSession)$('#auth-username').value=cloudSession.user.username;if(!$('#auth-dialog').open)$('#auth-dialog').showModal()}
+$('#private-login').onclick=()=>showAuth();
+$('#open-auth').onclick=()=>{if(cloudSession&&!cloudNeedsLogin){notify('当前账号：'+cloudSession.user.username+'。手机上使用相同账号登录即可。');return}showAuth()};$('#auth-close').onclick=()=>$('#auth-dialog').close();document.querySelectorAll('[data-auth-mode]').forEach(b=>b.onclick=()=>showAuth(b.dataset.authMode));
+$('#auth-form').onsubmit=async event=>{event.preventDefault();const name=$('#auth-username').value.trim(),password=$('#auth-password').value;if(authMode!=='login'&&password!==$('#auth-confirm').value){$('#auth-error').textContent='两次密码不一致';return}if(authMode==='register'&&!registrationInvite){$('#auth-error').textContent='请使用你的专属注册链接。已有账号请直接登录。';return}$('#auth-submit').disabled=true;$('#auth-error').textContent='';try{const data=await cloudRequest(authMode,{method:'POST',body:JSON.stringify({username:name,password,...(authMode==='register'?{invite:registrationInvite}:{}),...(authMode==='recover'?{recoveryCode:$('#auth-recovery').value.trim()}:{})})},null);try{localStorage.setItem(AUTH_KEY,JSON.stringify({token:data.token,user:data.user}))}catch{}$('#auth-dialog').close();$('#auth-password').value='';$('#auth-confirm').value='';$('#auth-recovery').value='';if(data.recoveryCode){$('#recovery-code').value=data.recoveryCode;$('#recovery-account').textContent=data.user.username;$('#recovery-ack').checked=false;$('#recovery-done').disabled=true;$('#recovery-dialog').showModal();registrationInvite=''}try{await setCloudSession({token:data.token,user:data.user},{offerMigration:true})}catch(error){privateGate(false,'记录暂未连接：'+error.message+'。请重新登录重试。')}}catch(error){$('#auth-error').textContent=error.message}finally{$('#auth-submit').disabled=false}};
+$('#recovery-ack').onchange=event=>$('#recovery-done').disabled=!event.target.checked;$('#recovery-done').onclick=()=>{$('#recovery-dialog').close();$('#recovery-code').value=''};$('#recovery-download').onclick=()=>download('routine-恢复码.txt','账号：'+$('#recovery-account').textContent+'\n恢复码：'+$('#recovery-code').value+'\n请妥善保存，恢复密码后旧恢复码会失效。','text/plain;charset=utf-8');
+$('#cloud-logout').onclick=async()=>{if(cloudDirty&&!confirm('还有未上传的修改。退出后它们会留在当前账号的本机缓存，重新登录后继续同步。确认退出？'))return;const old=cloudSession;if(!old)return;try{localStorage.removeItem(AUTH_KEY)}catch{}lockPrivate('已退出，个人记录已锁定。');try{await cloudRequest('logout',{method:'POST'},old.token)}catch{}};
+$('#sync-now').onclick=()=>void synchronizeCloud();
+for(const policy of ['local','remote'])$('#conflict-'+policy).onclick=()=>{if(!cloudConflict)return;const pending=cloudConflict,merged=mergeCloud(pending.base,state,pending.remote.document,policy);try{localStorage.setItem(KEY+'.conflict-backup-'+Date.now(),JSON.stringify(state));state=validate(merged.document);cloudBase=copyCloud(pending.remote.document);cloudRevision=pending.remote.revision;cloudDirty=!sameRecord(state,cloudBase);cloudConflict=null;$('#conflict-dialog').close();cloudPersist();cloudPaint();void synchronizeCloud()}catch(error){notify('暂时无法合并：'+error.message+'，请先备份记录')}};
+$('#conflict-backup').onclick=()=>$('#backup').click();
+let restoringPrivate=false;
+async function restorePrivateSession(){if(restoringPrivate||cloudSession)return;let session;try{session=JSON.parse(localStorage.getItem(AUTH_KEY)||'null')}catch{}if(!session?.token||!session.user?.id)return;restoringPrivate=true;privateGate(false,'正在验证账号…');try{await setCloudSession(session)}catch(error){privateGate(false,error.status===401?'登录已过期，请重新登录。':'暂时无法验证账号，请联网后重试。')}finally{restoringPrivate=false}}
+function reconnectPrivate(){if(cloudSession)void synchronizeCloud();else void restorePrivateSession()}
+window.addEventListener('online',reconnectPrivate);window.addEventListener('focus',reconnectPrivate);document.addEventListener('visibilitychange',()=>{if(!document.hidden)reconnectPrivate()});
+window.addEventListener('storage',event=>{if(event.key===KEY&&cloudSession){try{state=validate(JSON.parse(event.newValue));cloudDirty=!sameRecord(state,cloudBase);cloudMetadata();cloudPaint();queueCloud()}catch{}}if(event.key===AUTH_KEY&&event.newValue===null){lockPrivate('账号已在其他标签页退出，请重新登录。')}});
+setInterval(()=>void synchronizeCloud(),15000);
+(()=>{cloudUserLabel();privateGate(false);const hash=new URLSearchParams(location.hash.slice(1));if(hash.has('invite')){registrationInvite=hash.get('invite')||'';history.replaceState(null,'',location.pathname+location.search);showAuth('register')}void restorePrivateSession()})();
+
+$('#recovery-dialog').addEventListener('cancel',event=>event.preventDefault());
+
+$('#conflict-dialog').addEventListener('cancel',event=>event.preventDefault());
+</script></body></html>
